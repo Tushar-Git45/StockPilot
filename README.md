@@ -50,7 +50,7 @@ npm.cmd install
 npm.cmd run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) to explore the dashboard.
+Open [[http://localhost:3000](https://tushar-git45-datasentinel-data-quality-moni-dashboardapp-frp65y.streamlit.app/)]([http://localhost:3000](https://tushar-git45-datasentinel-data-quality-moni-dashboardapp-frp65y.streamlit.app/)) to explore the dashboard.
 
 ## Production Deployment Checklist
 - Provision Managed PostgreSQL (Neon / Supabase) and run `db/schema.sql`.
