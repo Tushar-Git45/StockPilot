@@ -1,0 +1,1 @@
+settlement_id,settlement_date,channel,order_id,gross_collected,charged_fee,tax_tcs_tds,refund_deduction,net_settled,bank_utr

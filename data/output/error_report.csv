@@ -1,0 +1,7 @@
+file_type,row_number,severity,error_code,reason,raw_key
+orders,528,warning,DUPLICATE_ROW,"Duplicate order line (OD261201-1006, SP-BEDSH-BAM) skipped",OD261201-1006|SP-BEDSH-BAM
+orders,529,error,MISSING_REQUIRED,Empty required field(s): sku,OD261215-ERR1|
+orders,530,error,INVALID_DATE,Unparseable order_date 'not-a-date',OD261215-ERR2|SP-KURTA-IND
+orders,531,error,UNMATCHED_SKU,SKU 'SP-UNKNOWN-99' not found in sku_costs.csv,OD261218-ERR3|SP-UNKNOWN-99
+orders,532,error,INCONSISTENT_AMOUNT,discount (1200.0) > gross_amount (899.0) or zero gross on active order,OD261220-ERR4|SP-BOTTLE-COP
+settlements,391,warning,DUPLICATE_ROW,"Duplicate settlement (SET-8003, OD261201-1004) skipped",SET-8003|OD261201-1004

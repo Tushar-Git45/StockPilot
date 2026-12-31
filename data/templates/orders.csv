@@ -1,0 +1,1 @@
+order_id,order_date,channel,sku,quantity,gross_amount,discount,order_status,payment_mode,expected_fee,shipping_cost,customer_id

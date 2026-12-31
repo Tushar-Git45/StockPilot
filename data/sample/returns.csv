@@ -1,0 +1,79 @@
+return_id,order_id,return_date,channel,sku,quantity,refund_amount,return_type,reverse_shipping_cost,recoverable,reason
+RET-501,OD261201-1004,2026-12-06,Amazon,SP-FACEW-NEM,1,356.6,Customer Return,72.51,Yes,Color slightly different
+RET-502,OD261201-1006,2026-12-07,Myntra,SP-BEDSH-BAM,1,1723.92,Customer Return,69.63,Yes,Quality below expectation
+RET-503,OD261202-1015,2026-12-10,Amazon,SP-KURTA-IND,1,0.0,RTO,73.56,Yes,Fake/unverified phone number
+RET-504,OD261202-1017,2026-12-11,Amazon,SP-BOTTLE-COP,1,0.0,RTO,90.45,Yes,Customer unavailable
+RET-505,OD261202-1025,2026-12-09,Amazon,SP-FACEW-NEM,1,358.16,Customer Return,74.93,No,Damaged in transit
+RET-506,OD261202-1031,2026-12-08,Flipkart,SP-YOGA-PRO,2,0.0,RTO,81.28,Yes,Incorrect address
+RET-507,OD261203-1038,2026-12-08,Shopify,SP-SERUM-VTC,1,680.64,Customer Return,93.21,No,Color slightly different
+RET-508,OD261203-1041,2026-12-08,Amazon,SP-BEDSH-BAM,1,0.0,RTO,57.41,Yes,Fake/unverified phone number
+RET-509,OD261204-1058,2026-12-13,Flipkart,SP-BELT-REV,1,0.0,RTO,62.43,No,Incorrect address
+RET-510,OD261204-1060,2026-12-08,Amazon,SP-MUG-CER,1,0.0,RTO,148.16,Yes,Customer unavailable
+RET-511,OD261205-1069,2026-12-13,Shopify,SP-LUNCH-STL,1,0.0,RTO,74.33,Yes,COD refused at doorstep
+RET-512,OD261205-1070,2026-12-13,Shopify,SP-SERUM-VTC,1,632.93,Customer Return,71.19,Yes,Color slightly different
+RET-513,OD261205-1084,2026-12-09,Shopify,SP-WALL-LTH,3,0.0,RTO,135.01,Yes,Incorrect address
+RET-514,OD261205-1085,2026-12-13,Shopify,SP-SERUM-VTC,1,679.39,Customer Return,77.3,No,Changed mind
+RET-515,OD261206-1091,2026-12-12,Shopify,SP-BOTTLE-COP,1,0.0,RTO,89.05,Yes,Incorrect address
+RET-516,OD261206-1101,2026-12-14,Amazon,SP-SERUM-VTC,1,0.0,RTO,67.33,Yes,Incorrect address
+RET-517,OD261206-1108,2026-12-15,Myntra,SP-LAMP-LED,2,0.0,RTO,82.4,Yes,Fake/unverified phone number
+RET-518,OD261206-1110,2026-12-10,Flipkart,SP-FACEW-NEM,1,0.0,RTO,66.7,Yes,Fake/unverified phone number
+RET-519,OD261207-1117,2026-12-16,Shopify,SP-KURTA-IND,1,0.0,RTO,82.95,Yes,COD refused at doorstep
+RET-520,OD261207-1118,2026-12-12,Flipkart,SP-YOGA-PRO,1,0.0,RTO,66.56,Yes,Fake/unverified phone number
+RET-521,OD261207-1121,2026-12-15,Shopify,SP-KURTA-IND,2,2343.38,Customer Return,108.08,Yes,Size mismatch
+RET-522,OD261208-1138,2026-12-15,Amazon,SP-CHAI-MSL,1,496.05,Customer Return,86.34,Yes,Quality below expectation
+RET-523,OD261208-1142,2026-12-13,Shopify,SP-CHAI-MSL,2,0.0,RTO,117.2,Yes,Customer unavailable
+RET-524,OD261208-1143,2026-12-12,Flipkart,SP-YOGA-PRO,1,1454.95,Customer Return,57.51,Yes,Changed mind
+RET-525,OD261209-1154,2026-12-13,Myntra,SP-CHAI-MSL,2,1078.53,Customer Return,91.17,Yes,Changed mind
+RET-526,OD261210-1163,2026-12-16,Amazon,SP-MUG-CER,2,0.0,RTO,165.63,Yes,Fake/unverified phone number
+RET-527,OD261210-1167,2026-12-19,Amazon,SP-WALL-LTH,1,0.0,RTO,65.18,Yes,Incorrect address
+RET-528,OD261210-1170,2026-12-15,Shopify,SP-SERUM-VTC,1,0.0,RTO,90.8,Yes,Fake/unverified phone number
+RET-529,OD261211-1179,2026-12-16,Shopify,SP-FACEW-NEM,1,0.0,RTO,77.38,Yes,Fake/unverified phone number
+RET-530,OD261212-1194,2026-12-19,Amazon,SP-MUG-CER,1,572.02,Customer Return,143.45,No,Quality below expectation
+RET-531,OD261212-1196,2026-12-16,Amazon,SP-BEDSH-BAM,1,0.0,RTO,80.35,Yes,Incorrect address
+RET-532,OD261212-1205,2026-12-17,Flipkart,SP-KURTA-IND,3,3568.89,Customer Return,119.62,Yes,Quality below expectation
+RET-533,OD261214-1228,2026-12-21,Amazon,SP-SERUM-VTC,1,0.0,RTO,72.61,Yes,COD refused at doorstep
+RET-534,OD261214-1237,2026-12-21,Myntra,SP-YOGA-PRO,1,1420.31,Customer Return,61.82,Yes,Size mismatch
+RET-535,OD261215-1252,2026-12-19,Flipkart,SP-LUNCH-STL,1,0.0,RTO,80.01,Yes,COD refused at doorstep
+RET-536,OD261215-1254,2026-12-23,Flipkart,SP-BOTTLE-COP,2,0.0,RTO,79.24,Yes,Fake/unverified phone number
+RET-537,OD261216-1264,2026-12-22,Myntra,SP-CHAI-MSL,2,0.0,RTO,112.55,Yes,COD refused at doorstep
+RET-538,OD261216-1271,2026-12-22,Myntra,SP-WALL-LTH,1,0.0,RTO,64.18,No,Fake/unverified phone number
+RET-539,OD261216-1276,2026-12-21,Flipkart,SP-CHAI-MSL,1,0.0,RTO,86.45,Yes,COD refused at doorstep
+RET-540,OD261218-1296,2026-12-22,Flipkart,SP-CHAI-MSL,1,536.18,Customer Return,78.48,No,Color slightly different
+RET-541,OD261218-1305,2026-12-23,Myntra,SP-FACEW-NEM,2,749.01,Customer Return,101.06,Yes,Quality below expectation
+RET-542,OD261218-1309,2026-12-24,Shopify,SP-YOGA-PRO,1,0.0,RTO,71.99,Yes,Fake/unverified phone number
+RET-543,OD261219-1310,2026-12-24,Myntra,SP-LUNCH-STL,1,0.0,RTO,59.87,Yes,Fake/unverified phone number
+RET-544,OD261219-1314,2026-12-24,Flipkart,SP-LUNCH-STL,1,0.0,RTO,64.63,Yes,COD refused at doorstep
+RET-545,OD261219-1324,2026-12-26,Flipkart,SP-LUNCH-STL,1,919.02,Customer Return,78.37,Yes,Size mismatch
+RET-546,OD261219-1327,2026-12-27,Shopify,SP-WALL-LTH,1,781.66,Customer Return,71.07,Yes,Color slightly different
+RET-547,OD261219-1333,2026-12-25,Amazon,SP-MUG-CER,1,571.38,Customer Return,163.15,Yes,Quality below expectation
+RET-548,OD261220-1335,2026-12-28,Flipkart,SP-LUNCH-STL,1,0.0,RTO,59.74,Yes,COD refused at doorstep
+RET-549,OD261220-1344,2026-12-25,Myntra,SP-LUNCH-STL,1,983.63,Customer Return,64.25,Yes,Quality below expectation
+RET-550,OD261220-1355,2026-12-25,Myntra,SP-LUNCH-STL,1,973.74,Customer Return,83.6,Yes,Quality below expectation
+RET-551,OD261222-1375,2026-12-26,Amazon,SP-BEDSH-BAM,1,1708.73,Customer Return,73.48,Yes,Quality below expectation
+RET-552,OD261222-1382,2026-12-26,Shopify,SP-KURTA-IND,1,0.0,RTO,77.0,Yes,COD refused at doorstep
+RET-553,OD261222-1386,2026-12-26,Amazon,SP-BEDSH-BAM,1,1729.49,Customer Return,76.51,Yes,Size mismatch
+RET-554,OD261223-1390,2026-12-30,Flipkart,SP-FACEW-NEM,1,384.46,Customer Return,73.12,Yes,Changed mind
+RET-555,OD261223-1394,2026-12-30,Flipkart,SP-FACEW-NEM,1,352.57,Customer Return,73.56,No,Size mismatch
+RET-556,OD261223-1395,2026-12-30,Shopify,SP-BELT-REV,1,0.0,RTO,72.41,Yes,COD refused at doorstep
+RET-557,OD261223-1403,2026-12-28,Flipkart,SP-FACEW-NEM,1,357.46,Customer Return,71.86,Yes,Quality below expectation
+RET-558,OD261223-1404,2026-12-30,Flipkart,SP-BOTTLE-COP,1,806.57,Customer Return,68.49,Yes,Changed mind
+RET-559,OD261224-1415,2026-12-30,Shopify,SP-CHAI-MSL,1,0.0,RTO,87.67,Yes,Incorrect address
+RET-560,OD261224-1417,2026-12-30,Shopify,SP-KURTA-IND,1,1293.17,Customer Return,72.31,Yes,Changed mind
+RET-561,OD261225-1420,2026-12-30,Shopify,SP-BOTTLE-COP,1,847.66,Customer Return,77.44,Yes,Color slightly different
+RET-562,OD261225-1427,2026-12-30,Flipkart,SP-YOGA-PRO,1,1468.36,Customer Return,75.51,No,Changed mind
+RET-563,OD261225-1428,2026-12-30,Myntra,SP-SERUM-VTC,1,689.95,Customer Return,82.74,Yes,Damaged in transit
+RET-564,OD261226-1434,2026-12-30,Shopify,SP-FACEW-NEM,1,0.0,RTO,99.35,Yes,Customer unavailable
+RET-565,OD261226-1445,2026-12-30,Flipkart,SP-LUNCH-STL,1,928.23,Customer Return,65.15,Yes,Color slightly different
+RET-566,OD261227-1457,2026-12-30,Amazon,SP-CHAI-MSL,1,493.13,Customer Return,82.61,Yes,Size mismatch
+RET-567,OD261227-1462,2026-12-30,Flipkart,SP-FACEW-NEM,2,721.8,Customer Return,86.47,Yes,Quality below expectation
+RET-568,OD261227-1469,2026-12-30,Myntra,SP-BOTTLE-COP,1,868.09,Customer Return,71.32,No,Quality below expectation
+RET-569,OD261227-1471,2026-12-30,Amazon,SP-CHAI-MSL,1,0.0,RTO,60.84,Yes,COD refused at doorstep
+RET-570,OD261227-1475,2026-12-30,Flipkart,SP-WALL-LTH,1,0.0,RTO,57.4,Yes,Incorrect address
+RET-571,OD261228-1478,2026-12-30,Flipkart,SP-BELT-REV,1,814.14,Customer Return,62.22,Yes,Quality below expectation
+RET-572,OD261228-1486,2026-12-30,Shopify,SP-BOTTLE-COP,3,0.0,RTO,130.67,Yes,COD refused at doorstep
+RET-573,OD261228-1491,2026-12-30,Flipkart,SP-CHAI-MSL,1,532.84,Customer Return,70.45,Yes,Quality below expectation
+RET-574,OD261229-1507,2026-12-30,Shopify,SP-FACEW-NEM,1,396.12,Customer Return,76.78,Yes,Changed mind
+RET-575,OD261230-1514,2026-12-30,Amazon,SP-YOGA-PRO,1,1473.83,Customer Return,64.89,Yes,Damaged in transit
+RET-576,OD261230-1517,2026-12-30,Myntra,SP-LUNCH-STL,1,890.25,Customer Return,74.1,Yes,Size mismatch
+RET-577,OD261230-1518,2026-12-30,Myntra,SP-LAMP-LED,1,0.0,RTO,75.41,Yes,Fake/unverified phone number
+RET-578,OD261230-1523,2026-12-30,Amazon,SP-BEDSH-BAM,1,0.0,RTO,78.26,No,Incorrect address
